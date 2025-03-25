@@ -1,0 +1,2 @@
+whatif="The World ends Today"
+print(len(whatif)-len("not at all")
